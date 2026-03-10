@@ -16,7 +16,11 @@ Do **not** use public issues, pull requests, or discussions in this repository t
 - exploit details, proof-of-concept attack paths, or sensitive operational information
 - private implementation details that are not already intentionally public
 
-If a concern affects the private implementation, report it through a private maintainer contact or a private security reporting channel, if one is available.
+If a concern affects the private implementation, report it through the private security contact listed for this project:
+
+- Security contact: [maintainer email or other private channel here]
+
+If no private security contact is currently listed, do not disclose sensitive details publicly. Use a minimal private maintainer contact path first and wait for a private channel before sharing technical details.
 
 If a concern is limited to public documentation in this repository, a normal documentation issue or pull request is acceptable only when doing so does not disclose sensitive details.
 

@@ -1,10 +1,10 @@
 # Contributing
 
-This repository currently accepts changes to public documentation only.
+This repository accepts changes to public documentation only.
 
 ## In scope
 
-Contributions are currently limited to documentation changes in this repository, including:
+Contributions are limited to documentation changes in this repository, including:
 
 - wording corrections
 - architecture or status clarifications
@@ -17,7 +17,7 @@ This repository does **not** accept contributions for:
 
 - code changes to the private implementation
 - pull requests that assume the runtime, CLI, tests, configs, or release artifacts from `Project Invariant` are present here
-- install, build, or test instructions for code that is not published in this repository
+- install, build, test, or self-hosting instructions for code that is not published in this repository
 
 ## Before opening a pull request
 
@@ -26,7 +26,7 @@ Before proposing a change:
 - make sure important claims can be supported by the public repository or are clearly framed as public summaries of the private implementation
 - prefer conservative wording when publication status is unclear
 - mark future-facing material explicitly as planned or intended
-- avoid introducing language that implies public availability, that it is self-hostable from this repository, or runnable artifacts unless that is explicitly true
+- avoid introducing language that implies public availability, that it is self-hostable from this repository, or that runnable artifacts exist unless that is explicitly true
 
 ## Local validation
 
@@ -43,3 +43,9 @@ Do **not** open a public pull request that would expose:
 - security-relevant internal information
 
 Use the private reporting path described in `SECURITY.md` when needed.
+
+## Contribution terms
+
+By submitting a pull request to this repository, you agree that the submitted documentation changes may be reviewed, edited, and incorporated into this repository by the maintainer.
+
+This repository is published under an all-rights-reserved license. Submitting a contribution does not grant any broader reuse rights to the repository contents beyond what is explicitly stated in `LICENSE`.

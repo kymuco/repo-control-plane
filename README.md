@@ -15,6 +15,19 @@ This project explores a different model: repository workflows executed through a
 
 The goal of this repository is to document that direction publicly without implying that it is self-hostable from this repository.
 
+## What this repository can describe publicly
+
+This repository can currently describe, at a high level:
+
+- the public/private boundary of the project
+- the current workflow inventory
+- architecture direction and operator surface boundaries
+- publication limits and security boundary language
+
+A typical governed workflow in the private implementation follows this shape:
+
+request -> constrained workflow selection -> policy/API checks -> approval point where required -> reportable outcome
+
 ## Current private implementation
 
 **Review date:** 2026-03-10
