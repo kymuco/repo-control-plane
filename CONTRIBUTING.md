@@ -49,3 +49,5 @@ Use the private reporting path described in `SECURITY.md` when needed.
 By submitting a pull request to this repository, you agree that the submitted documentation changes may be reviewed, edited, and incorporated into this repository by the maintainer.
 
 This repository is published under an all-rights-reserved license. Submitting a contribution does not grant any broader reuse rights to the repository contents beyond what is explicitly stated in `LICENSE`.
+
+Repository visibility on GitHub does not change these license restrictions.
